@@ -118,5 +118,5 @@ Hi, I'm Swathi, a Full Stack Developer passionate about building web application
 I enjoy working with modern web technologies, developing user-friendly applications, and exploring areas like database management, data engineering, and analytics.
 
 Connect with me:
-- GitHub: Your GitHub Profile
+- GitHub: https://github.com/swathi2006
 - LinkedIn: https://www.linkedin.com/in/swathi-vutukuri/
